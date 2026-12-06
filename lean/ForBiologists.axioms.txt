@@ -1,0 +1,10 @@
+warning: mathlib: repository '/workspace/emilie-lean/.lake/packages/mathlib' has local changes
+'ForBiologists.symmetric_cause_symmetric_effect' does not depend on any axioms
+'ForBiologists.asymmetric_effect_needs_asymmetric_cause' does not depend on any axioms
+'ForBiologists.archimedes_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForBiologists.achilles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForBiologists.determinate_parts_halving_ends' depends on axioms: [propext]
+'ForBiologists.geometric_halving_never_ends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForBiologists.over_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForBiologists.over_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForBiologists.double_speed' depends on axioms: [propext, Classical.choice, Quot.sound]
